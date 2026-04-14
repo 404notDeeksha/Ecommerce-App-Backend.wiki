@@ -1,4 +1,4 @@
-# **Middleware** - Central Err Handler
+# Central Err Handler - Middleware
 
 ```
 const errorHandler = (err, req, res, next) => {
